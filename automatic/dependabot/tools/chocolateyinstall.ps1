@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64bit   = 'https://github.com/dependabot/cli/releases/download/v1.97.0/dependabot-v1.97.0-windows-amd64.zip'
-$checksum64 = '6dad58d40f6bdb73ffa79326af4ea5c0c4314b24057a1a9becefec83c51e7461'
+$url64bit   = 'https://github.com/dependabot/cli/releases/download/v1.98.0/dependabot-v1.98.0-windows-amd64.zip'
+$checksum64 = '34f477e00a7f685522fe71988503db325ab0ff6aa0fb6f0ecda6a8039510e6d7'
 
 $toolsDir       = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
