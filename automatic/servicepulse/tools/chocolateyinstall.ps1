@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64bit   = 'https://github.com/Particular/ServicePulse/releases/download/2.14.1/Particular.ServicePulse-2.14.1.exe'
-$checksum64 = '354a41205c211dad7dd2261dff43935b787a30fcdef773552435365bcea741a4'
+$url64bit   = 'https://github.com/Particular/ServicePulse/releases/download/2.15.0/Particular.ServicePulse-2.15.0.exe'
+$checksum64 = '25c0cd7995bc64ed5040d9c3461b474a751565c6f3cb5c5be685384117efa39c'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
