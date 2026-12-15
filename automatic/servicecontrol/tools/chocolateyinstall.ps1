@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64bit      = 'https://github.com/Particular/ServiceControl/releases/download/7.0.3/Particular.ServiceControl-7.0.3.exe'
-$checksum64    = '07e5252879f46b0d90c40ae821823e6e6f263ea7e8f468852e0bcb68318ad524'
+$url64bit      = 'https://github.com/Particular/ServiceControl/releases/download/7.1.0/Particular.ServiceControl-7.1.0.exe'
+$checksum64    = '9d0722f24050b6edfec14e79a8f9fc5a31695ab07b8042e22aa0dfcf7af84421'
 $toolsDir      = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $pp = Get-PackageParameters
 
