@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64bit   = 'https://github.com/TraGicCode/busly-cli/releases/download/v0.64.35/busly-cli-v0.64.35-win-x64.zip'
-$checksum64 = '5a3819bfb72ac9978049364c27ccd04d4d8384144bd015ab8a1ef2d406796020'
+$url64bit   = 'https://github.com/TraGicCode/busly-cli/releases/download/v0.64.36/busly-cli-v0.64.36-win-x64.zip'
+$checksum64 = 'aaae08e6ef1afdf74793ec406b5c2484c3f906032c9b5b15fd38d5da41a6178a'
 
 $toolsDir       = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
