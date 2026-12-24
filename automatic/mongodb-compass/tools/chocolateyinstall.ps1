@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64bit   = 'https://github.com/mongodb-js/compass/releases/download/v1.54.1/mongodb-compass-1.54.1-win32-x64.msi'
-$checksum64 = '7d74f2791bad6386ab70ac870231edbcd1612c7c98e5c7988f89fb06cf7cdea8'
+$url64bit   = 'https://github.com/mongodb-js/compass/releases/download/v1.55.0/mongodb-compass-1.55.0-win32-x64.msi'
+$checksum64 = '65d86634f8e442356a30bf643362b282fa90ada525285831fe2e873d49153d87'
 
 
 $packageArgs = @{
